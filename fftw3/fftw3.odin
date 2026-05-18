@@ -113,127 +113,127 @@ foreign lib {
 	fftw_execute :: proc(p: fftw_plan) ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftw_plan_dft :: proc(rank: i32, n: ^i32, _in: ^fftw_complex, out: ^fftw_complex, sign: Sign, flags: Flags) -> fftw_plan ---
+	fftw_plan_dft :: proc(rank: i32, n: [^]i32, _in: [^]fftw_complex, out: [^]fftw_complex, sign: Sign, flags: Flags) -> fftw_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftw_plan_dft_1d :: proc(n: i32, _in: ^fftw_complex, out: ^fftw_complex, sign: Sign, flags: Flags) -> fftw_plan ---
+	fftw_plan_dft_1d :: proc(n: i32, _in: [^]fftw_complex, out: [^]fftw_complex, sign: Sign, flags: Flags) -> fftw_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftw_plan_dft_2d :: proc(n0: i32, n1: i32, _in: ^fftw_complex, out: ^fftw_complex, sign: Sign, flags: Flags) -> fftw_plan ---
+	fftw_plan_dft_2d :: proc(n0: i32, n1: i32, _in: [^]fftw_complex, out: [^]fftw_complex, sign: Sign, flags: Flags) -> fftw_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftw_plan_dft_3d :: proc(n0: i32, n1: i32, n2: i32, _in: ^fftw_complex, out: ^fftw_complex, sign: Sign, flags: Flags) -> fftw_plan ---
+	fftw_plan_dft_3d :: proc(n0: i32, n1: i32, n2: i32, _in: [^]fftw_complex, out: [^]fftw_complex, sign: Sign, flags: Flags) -> fftw_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftw_plan_many_dft :: proc(rank: i32, n: ^i32, howmany: i32, _in: ^fftw_complex, inembed: ^i32, istride: i32, idist: i32, out: ^fftw_complex, onembed: ^i32, ostride: i32, odist: i32, sign: Sign, flags: Flags) -> fftw_plan ---
+	fftw_plan_many_dft :: proc(rank: i32, n: [^]i32, howmany: i32, _in: [^]fftw_complex, inembed: [^]i32, istride: i32, idist: i32, out: [^]fftw_complex, onembed: [^]i32, ostride: i32, odist: i32, sign: Sign, flags: Flags) -> fftw_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftw_plan_guru_dft :: proc(rank: i32, dims: ^fftw_iodim, howmany_rank: i32, howmany_dims: ^fftw_iodim, _in: ^fftw_complex, out: ^fftw_complex, sign: Sign, flags: Flags) -> fftw_plan ---
+	fftw_plan_guru_dft :: proc(rank: i32, dims: [^]fftw_iodim, howmany_rank: i32, howmany_dims: [^]fftw_iodim, _in: [^]fftw_complex, out: [^]fftw_complex, sign: Sign, flags: Flags) -> fftw_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftw_plan_guru_split_dft :: proc(rank: i32, dims: ^fftw_iodim, howmany_rank: i32, howmany_dims: ^fftw_iodim, ri: ^f64, ii: ^f64, ro: ^f64, io: ^f64, flags: Flags) -> fftw_plan ---
+	fftw_plan_guru_split_dft :: proc(rank: i32, dims: [^]fftw_iodim, howmany_rank: i32, howmany_dims: [^]fftw_iodim, ri: [^]f64, ii: [^]f64, ro: [^]f64, io: [^]f64, flags: Flags) -> fftw_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftw_plan_guru64_dft :: proc(rank: i32, dims: ^fftw_iodim64, howmany_rank: i32, howmany_dims: ^fftw_iodim64, _in: ^fftw_complex, out: ^fftw_complex, sign: Sign, flags: Flags) -> fftw_plan ---
+	fftw_plan_guru64_dft :: proc(rank: i32, dims: [^]fftw_iodim64, howmany_rank: i32, howmany_dims: [^]fftw_iodim64, _in: [^]fftw_complex, out: [^]fftw_complex, sign: Sign, flags: Flags) -> fftw_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftw_plan_guru64_split_dft :: proc(rank: i32, dims: ^fftw_iodim64, howmany_rank: i32, howmany_dims: ^fftw_iodim64, ri: ^f64, ii: ^f64, ro: ^f64, io: ^f64, flags: Flags) -> fftw_plan ---
+	fftw_plan_guru64_split_dft :: proc(rank: i32, dims: [^]fftw_iodim64, howmany_rank: i32, howmany_dims: [^]fftw_iodim64, ri: [^]f64, ii: [^]f64, ro: [^]f64, io: [^]f64, flags: Flags) -> fftw_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftw_execute_dft :: proc(p: fftw_plan, _in: ^fftw_complex, out: ^fftw_complex) ---
+	fftw_execute_dft :: proc(p: fftw_plan, _in: [^]fftw_complex, out: [^]fftw_complex) ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftw_execute_split_dft :: proc(p: fftw_plan, ri: ^f64, ii: ^f64, ro: ^f64, io: ^f64) ---
+	fftw_execute_split_dft :: proc(p: fftw_plan, ri: [^]f64, ii: [^]f64, ro: [^]f64, io: [^]f64) ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftw_plan_many_dft_r2c :: proc(rank: i32, n: ^i32, howmany: i32, _in: ^f64, inembed: ^i32, istride: i32, idist: i32, out: ^fftw_complex, onembed: ^i32, ostride: i32, odist: i32, flags: Flags) -> fftw_plan ---
+	fftw_plan_many_dft_r2c :: proc(rank: i32, n: [^]i32, howmany: i32, _in: [^]f64, inembed: [^]i32, istride: i32, idist: i32, out: [^]fftw_complex, onembed: [^]i32, ostride: i32, odist: i32, flags: Flags) -> fftw_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftw_plan_dft_r2c :: proc(rank: i32, n: ^i32, _in: ^f64, out: ^fftw_complex, flags: Flags) -> fftw_plan ---
+	fftw_plan_dft_r2c :: proc(rank: i32, n: [^]i32, _in: [^]f64, out: [^]fftw_complex, flags: Flags) -> fftw_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftw_plan_dft_r2c_1d :: proc(n: i32, _in: ^f64, out: ^fftw_complex, flags: Flags) -> fftw_plan ---
+	fftw_plan_dft_r2c_1d :: proc(n: i32, _in: [^]f64, out: [^]fftw_complex, flags: Flags) -> fftw_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftw_plan_dft_r2c_2d :: proc(n0: i32, n1: i32, _in: ^f64, out: ^fftw_complex, flags: Flags) -> fftw_plan ---
+	fftw_plan_dft_r2c_2d :: proc(n0: i32, n1: i32, _in: [^]f64, out: [^]fftw_complex, flags: Flags) -> fftw_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftw_plan_dft_r2c_3d :: proc(n0: i32, n1: i32, n2: i32, _in: ^f64, out: ^fftw_complex, flags: Flags) -> fftw_plan ---
+	fftw_plan_dft_r2c_3d :: proc(n0: i32, n1: i32, n2: i32, _in: [^]f64, out: [^]fftw_complex, flags: Flags) -> fftw_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftw_plan_many_dft_c2r :: proc(rank: i32, n: ^i32, howmany: i32, _in: ^fftw_complex, inembed: ^i32, istride: i32, idist: i32, out: ^f64, onembed: ^i32, ostride: i32, odist: i32, flags: Flags) -> fftw_plan ---
+	fftw_plan_many_dft_c2r :: proc(rank: i32, n: [^]i32, howmany: i32, _in: [^]fftw_complex, inembed: [^]i32, istride: i32, idist: i32, out: [^]f64, onembed: [^]i32, ostride: i32, odist: i32, flags: Flags) -> fftw_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftw_plan_dft_c2r :: proc(rank: i32, n: ^i32, _in: ^fftw_complex, out: ^f64, flags: Flags) -> fftw_plan ---
+	fftw_plan_dft_c2r :: proc(rank: i32, n: [^]i32, _in: [^]fftw_complex, out: [^]f64, flags: Flags) -> fftw_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftw_plan_dft_c2r_1d :: proc(n: i32, _in: ^fftw_complex, out: ^f64, flags: Flags) -> fftw_plan ---
+	fftw_plan_dft_c2r_1d :: proc(n: i32, _in: [^]fftw_complex, out: [^]f64, flags: Flags) -> fftw_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftw_plan_dft_c2r_2d :: proc(n0: i32, n1: i32, _in: ^fftw_complex, out: ^f64, flags: Flags) -> fftw_plan ---
+	fftw_plan_dft_c2r_2d :: proc(n0: i32, n1: i32, _in: [^]fftw_complex, out: [^]f64, flags: Flags) -> fftw_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftw_plan_dft_c2r_3d :: proc(n0: i32, n1: i32, n2: i32, _in: ^fftw_complex, out: ^f64, flags: Flags) -> fftw_plan ---
+	fftw_plan_dft_c2r_3d :: proc(n0: i32, n1: i32, n2: i32, _in: [^]fftw_complex, out: [^]f64, flags: Flags) -> fftw_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftw_plan_guru_dft_r2c :: proc(rank: i32, dims: ^fftw_iodim, howmany_rank: i32, howmany_dims: ^fftw_iodim, _in: ^f64, out: ^fftw_complex, flags: Flags) -> fftw_plan ---
+	fftw_plan_guru_dft_r2c :: proc(rank: i32, dims: [^]fftw_iodim, howmany_rank: i32, howmany_dims: [^]fftw_iodim, _in: [^]f64, out: [^]fftw_complex, flags: Flags) -> fftw_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftw_plan_guru_dft_c2r :: proc(rank: i32, dims: ^fftw_iodim, howmany_rank: i32, howmany_dims: ^fftw_iodim, _in: ^fftw_complex, out: ^f64, flags: Flags) -> fftw_plan ---
+	fftw_plan_guru_dft_c2r :: proc(rank: i32, dims: [^]fftw_iodim, howmany_rank: i32, howmany_dims: [^]fftw_iodim, _in: [^]fftw_complex, out: [^]f64, flags: Flags) -> fftw_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftw_plan_guru_split_dft_r2c :: proc(rank: i32, dims: ^fftw_iodim, howmany_rank: i32, howmany_dims: ^fftw_iodim, _in: ^f64, ro: ^f64, io: ^f64, flags: Flags) -> fftw_plan ---
+	fftw_plan_guru_split_dft_r2c :: proc(rank: i32, dims: [^]fftw_iodim, howmany_rank: i32, howmany_dims: [^]fftw_iodim, _in: [^]f64, ro: [^]f64, io: [^]f64, flags: Flags) -> fftw_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftw_plan_guru_split_dft_c2r :: proc(rank: i32, dims: ^fftw_iodim, howmany_rank: i32, howmany_dims: ^fftw_iodim, ri: ^f64, ii: ^f64, out: ^f64, flags: Flags) -> fftw_plan ---
+	fftw_plan_guru_split_dft_c2r :: proc(rank: i32, dims: [^]fftw_iodim, howmany_rank: i32, howmany_dims: [^]fftw_iodim, ri: [^]f64, ii: [^]f64, out: [^]f64, flags: Flags) -> fftw_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftw_plan_guru64_dft_r2c :: proc(rank: i32, dims: ^fftw_iodim64, howmany_rank: i32, howmany_dims: ^fftw_iodim64, _in: ^f64, out: ^fftw_complex, flags: Flags) -> fftw_plan ---
+	fftw_plan_guru64_dft_r2c :: proc(rank: i32, dims: [^]fftw_iodim64, howmany_rank: i32, howmany_dims: [^]fftw_iodim64, _in: [^]f64, out: [^]fftw_complex, flags: Flags) -> fftw_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftw_plan_guru64_dft_c2r :: proc(rank: i32, dims: ^fftw_iodim64, howmany_rank: i32, howmany_dims: ^fftw_iodim64, _in: ^fftw_complex, out: ^f64, flags: Flags) -> fftw_plan ---
+	fftw_plan_guru64_dft_c2r :: proc(rank: i32, dims: [^]fftw_iodim64, howmany_rank: i32, howmany_dims: [^]fftw_iodim64, _in: [^]fftw_complex, out: [^]f64, flags: Flags) -> fftw_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftw_plan_guru64_split_dft_r2c :: proc(rank: i32, dims: ^fftw_iodim64, howmany_rank: i32, howmany_dims: ^fftw_iodim64, _in: ^f64, ro: ^f64, io: ^f64, flags: Flags) -> fftw_plan ---
+	fftw_plan_guru64_split_dft_r2c :: proc(rank: i32, dims: [^]fftw_iodim64, howmany_rank: i32, howmany_dims: [^]fftw_iodim64, _in: [^]f64, ro: [^]f64, io: [^]f64, flags: Flags) -> fftw_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftw_plan_guru64_split_dft_c2r :: proc(rank: i32, dims: ^fftw_iodim64, howmany_rank: i32, howmany_dims: ^fftw_iodim64, ri: ^f64, ii: ^f64, out: ^f64, flags: Flags) -> fftw_plan ---
+	fftw_plan_guru64_split_dft_c2r :: proc(rank: i32, dims: [^]fftw_iodim64, howmany_rank: i32, howmany_dims: [^]fftw_iodim64, ri: [^]f64, ii: [^]f64, out: [^]f64, flags: Flags) -> fftw_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftw_execute_dft_r2c :: proc(p: fftw_plan, _in: ^f64, out: ^fftw_complex) ---
+	fftw_execute_dft_r2c :: proc(p: fftw_plan, _in: [^]f64, out: [^]fftw_complex) ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftw_execute_dft_c2r :: proc(p: fftw_plan, _in: ^fftw_complex, out: ^f64) ---
+	fftw_execute_dft_c2r :: proc(p: fftw_plan, _in: [^]fftw_complex, out: [^]f64) ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftw_execute_split_dft_r2c :: proc(p: fftw_plan, _in: ^f64, ro: ^f64, io: ^f64) ---
+	fftw_execute_split_dft_r2c :: proc(p: fftw_plan, _in: [^]f64, ro: [^]f64, io: [^]f64) ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftw_execute_split_dft_c2r :: proc(p: fftw_plan, ri: ^f64, ii: ^f64, out: ^f64) ---
+	fftw_execute_split_dft_c2r :: proc(p: fftw_plan, ri: [^]f64, ii: [^]f64, out: [^]f64) ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftw_plan_many_r2r :: proc(rank: i32, n: ^i32, howmany: i32, _in: ^f64, inembed: ^i32, istride: i32, idist: i32, out: ^f64, onembed: ^i32, ostride: i32, odist: i32, kind: ^fftw_r2r_kind, flags: Flags) -> fftw_plan ---
+	fftw_plan_many_r2r :: proc(rank: i32, n: [^]i32, howmany: i32, _in: [^]f64, inembed: [^]i32, istride: i32, idist: i32, out: [^]f64, onembed: [^]i32, ostride: i32, odist: i32, kind: [^]fftw_r2r_kind, flags: Flags) -> fftw_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftw_plan_r2r :: proc(rank: i32, n: ^i32, _in: ^f64, out: ^f64, kind: ^fftw_r2r_kind, flags: Flags) -> fftw_plan ---
+	fftw_plan_r2r :: proc(rank: i32, n: [^]i32, _in: [^]f64, out: [^]f64, kind: [^]fftw_r2r_kind, flags: Flags) -> fftw_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftw_plan_r2r_1d :: proc(n: i32, _in: ^f64, out: ^f64, kind: fftw_r2r_kind, flags: Flags) -> fftw_plan ---
+	fftw_plan_r2r_1d :: proc(n: i32, _in: [^]f64, out: [^]f64, kind: fftw_r2r_kind, flags: Flags) -> fftw_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftw_plan_r2r_2d :: proc(n0: i32, n1: i32, _in: ^f64, out: ^f64, kind0: fftw_r2r_kind, kind1: fftw_r2r_kind, flags: Flags) -> fftw_plan ---
+	fftw_plan_r2r_2d :: proc(n0: i32, n1: i32, _in: [^]f64, out: [^]f64, kind0: fftw_r2r_kind, kind1: fftw_r2r_kind, flags: Flags) -> fftw_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftw_plan_r2r_3d :: proc(n0: i32, n1: i32, n2: i32, _in: ^f64, out: ^f64, kind0: fftw_r2r_kind, kind1: fftw_r2r_kind, kind2: fftw_r2r_kind, flags: Flags) -> fftw_plan ---
+	fftw_plan_r2r_3d :: proc(n0: i32, n1: i32, n2: i32, _in: [^]f64, out: [^]f64, kind0: fftw_r2r_kind, kind1: fftw_r2r_kind, kind2: fftw_r2r_kind, flags: Flags) -> fftw_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftw_plan_guru_r2r :: proc(rank: i32, dims: ^fftw_iodim, howmany_rank: i32, howmany_dims: ^fftw_iodim, _in: ^f64, out: ^f64, kind: ^fftw_r2r_kind, flags: Flags) -> fftw_plan ---
+	fftw_plan_guru_r2r :: proc(rank: i32, dims: [^]fftw_iodim, howmany_rank: i32, howmany_dims: [^]fftw_iodim, _in: [^]f64, out: [^]f64, kind: [^]fftw_r2r_kind, flags: Flags) -> fftw_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftw_plan_guru64_r2r :: proc(rank: i32, dims: ^fftw_iodim64, howmany_rank: i32, howmany_dims: ^fftw_iodim64, _in: ^f64, out: ^f64, kind: ^fftw_r2r_kind, flags: Flags) -> fftw_plan ---
+	fftw_plan_guru64_r2r :: proc(rank: i32, dims: [^]fftw_iodim64, howmany_rank: i32, howmany_dims: [^]fftw_iodim64, _in: [^]f64, out: [^]f64, kind: [^]fftw_r2r_kind, flags: Flags) -> fftw_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftw_execute_r2r :: proc(p: fftw_plan, _in: ^f64, out: ^f64) ---
+	fftw_execute_r2r :: proc(p: fftw_plan, _in: [^]f64, out: [^]f64) ---
 
 	/* end of FFTW_DEFINE_API macro */
 	fftw_destroy_plan :: proc(p: fftw_plan) ---
@@ -305,10 +305,10 @@ foreign lib {
 	fftw_malloc :: proc(n: c.size_t) -> rawptr ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftw_alloc_real :: proc(n: c.size_t) -> ^f64 ---
+	fftw_alloc_real :: proc(n: c.size_t) -> [^]f64 ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftw_alloc_complex :: proc(n: c.size_t) -> ^fftw_complex ---
+	fftw_alloc_complex :: proc(n: c.size_t) -> [^]fftw_complex ---
 
 	/* end of FFTW_DEFINE_API macro */
 	fftw_free :: proc(p: rawptr) ---
@@ -323,7 +323,7 @@ foreign lib {
 	fftw_cost :: proc(p: fftw_plan) -> f64 ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftw_alignment_of :: proc(p: ^f64) -> i32 ---
+	fftw_alignment_of :: proc(p: [^]f64) -> i32 ---
 }
 
 /* end of FFTW_DEFINE_API macro */
@@ -354,127 +354,127 @@ foreign libf {
 	fftwf_execute :: proc(p: fftwf_plan) ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftwf_plan_dft :: proc(rank: i32, n: ^i32, _in: ^fftwf_complex, out: ^fftwf_complex, sign: Sign, flags: Flags) -> fftwf_plan ---
+	fftwf_plan_dft :: proc(rank: i32, n: [^]i32, _in: [^]fftwf_complex, out: [^]fftwf_complex, sign: Sign, flags: Flags) -> fftwf_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftwf_plan_dft_1d :: proc(n: i32, _in: ^fftwf_complex, out: ^fftwf_complex, sign: Sign, flags: Flags) -> fftwf_plan ---
+	fftwf_plan_dft_1d :: proc(n: i32, _in: [^]fftwf_complex, out: [^]fftwf_complex, sign: Sign, flags: Flags) -> fftwf_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftwf_plan_dft_2d :: proc(n0: i32, n1: i32, _in: ^fftwf_complex, out: ^fftwf_complex, sign: Sign, flags: Flags) -> fftwf_plan ---
+	fftwf_plan_dft_2d :: proc(n0: i32, n1: i32, _in: [^]fftwf_complex, out: [^]fftwf_complex, sign: Sign, flags: Flags) -> fftwf_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftwf_plan_dft_3d :: proc(n0: i32, n1: i32, n2: i32, _in: ^fftwf_complex, out: ^fftwf_complex, sign: Sign, flags: Flags) -> fftwf_plan ---
+	fftwf_plan_dft_3d :: proc(n0: i32, n1: i32, n2: i32, _in: [^]fftwf_complex, out: [^]fftwf_complex, sign: Sign, flags: Flags) -> fftwf_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftwf_plan_many_dft :: proc(rank: i32, n: ^i32, howmany: i32, _in: ^fftwf_complex, inembed: ^i32, istride: i32, idist: i32, out: ^fftwf_complex, onembed: ^i32, ostride: i32, odist: i32, sign: Sign, flags: Flags) -> fftwf_plan ---
+	fftwf_plan_many_dft :: proc(rank: i32, n: [^]i32, howmany: i32, _in: [^]fftwf_complex, inembed: [^]i32, istride: i32, idist: i32, out: [^]fftwf_complex, onembed: [^]i32, ostride: i32, odist: i32, sign: Sign, flags: Flags) -> fftwf_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftwf_plan_guru_dft :: proc(rank: i32, dims: ^fftwf_iodim, howmany_rank: i32, howmany_dims: ^fftwf_iodim, _in: ^fftwf_complex, out: ^fftwf_complex, sign: Sign, flags: Flags) -> fftwf_plan ---
+	fftwf_plan_guru_dft :: proc(rank: i32, dims: [^]fftwf_iodim, howmany_rank: i32, howmany_dims: [^]fftwf_iodim, _in: [^]fftwf_complex, out: [^]fftwf_complex, sign: Sign, flags: Flags) -> fftwf_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftwf_plan_guru_split_dft :: proc(rank: i32, dims: ^fftwf_iodim, howmany_rank: i32, howmany_dims: ^fftwf_iodim, ri: ^f32, ii: ^f32, ro: ^f32, io: ^f32, flags: Flags) -> fftwf_plan ---
+	fftwf_plan_guru_split_dft :: proc(rank: i32, dims: [^]fftwf_iodim, howmany_rank: i32, howmany_dims: [^]fftwf_iodim, ri: [^]f32, ii: [^]f32, ro: [^]f32, io: [^]f32, flags: Flags) -> fftwf_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftwf_plan_guru64_dft :: proc(rank: i32, dims: ^fftwf_iodim64, howmany_rank: i32, howmany_dims: ^fftwf_iodim64, _in: ^fftwf_complex, out: ^fftwf_complex, sign: Sign, flags: Flags) -> fftwf_plan ---
+	fftwf_plan_guru64_dft :: proc(rank: i32, dims: [^]fftwf_iodim64, howmany_rank: i32, howmany_dims: [^]fftwf_iodim64, _in: [^]fftwf_complex, out: [^]fftwf_complex, sign: Sign, flags: Flags) -> fftwf_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftwf_plan_guru64_split_dft :: proc(rank: i32, dims: ^fftwf_iodim64, howmany_rank: i32, howmany_dims: ^fftwf_iodim64, ri: ^f32, ii: ^f32, ro: ^f32, io: ^f32, flags: Flags) -> fftwf_plan ---
+	fftwf_plan_guru64_split_dft :: proc(rank: i32, dims: [^]fftwf_iodim64, howmany_rank: i32, howmany_dims: [^]fftwf_iodim64, ri: [^]f32, ii: [^]f32, ro: [^]f32, io: [^]f32, flags: Flags) -> fftwf_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftwf_execute_dft :: proc(p: fftwf_plan, _in: ^fftwf_complex, out: ^fftwf_complex) ---
+	fftwf_execute_dft :: proc(p: fftwf_plan, _in: [^]fftwf_complex, out: [^]fftwf_complex) ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftwf_execute_split_dft :: proc(p: fftwf_plan, ri: ^f32, ii: ^f32, ro: ^f32, io: ^f32) ---
+	fftwf_execute_split_dft :: proc(p: fftwf_plan, ri: [^]f32, ii: [^]f32, ro: [^]f32, io: [^]f32) ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftwf_plan_many_dft_r2c :: proc(rank: i32, n: ^i32, howmany: i32, _in: ^f32, inembed: ^i32, istride: i32, idist: i32, out: ^fftwf_complex, onembed: ^i32, ostride: i32, odist: i32, flags: Flags) -> fftwf_plan ---
+	fftwf_plan_many_dft_r2c :: proc(rank: i32, n: [^]i32, howmany: i32, _in: [^]f32, inembed: [^]i32, istride: i32, idist: i32, out: [^]fftwf_complex, onembed: [^]i32, ostride: i32, odist: i32, flags: Flags) -> fftwf_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftwf_plan_dft_r2c :: proc(rank: i32, n: ^i32, _in: ^f32, out: ^fftwf_complex, flags: Flags) -> fftwf_plan ---
+	fftwf_plan_dft_r2c :: proc(rank: i32, n: [^]i32, _in: [^]f32, out: [^]fftwf_complex, flags: Flags) -> fftwf_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftwf_plan_dft_r2c_1d :: proc(n: i32, _in: ^f32, out: ^fftwf_complex, flags: Flags) -> fftwf_plan ---
+	fftwf_plan_dft_r2c_1d :: proc(n: i32, _in: [^]f32, out: [^]fftwf_complex, flags: Flags) -> fftwf_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftwf_plan_dft_r2c_2d :: proc(n0: i32, n1: i32, _in: ^f32, out: ^fftwf_complex, flags: Flags) -> fftwf_plan ---
+	fftwf_plan_dft_r2c_2d :: proc(n0: i32, n1: i32, _in: [^]f32, out: [^]fftwf_complex, flags: Flags) -> fftwf_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftwf_plan_dft_r2c_3d :: proc(n0: i32, n1: i32, n2: i32, _in: ^f32, out: ^fftwf_complex, flags: Flags) -> fftwf_plan ---
+	fftwf_plan_dft_r2c_3d :: proc(n0: i32, n1: i32, n2: i32, _in: [^]f32, out: [^]fftwf_complex, flags: Flags) -> fftwf_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftwf_plan_many_dft_c2r :: proc(rank: i32, n: ^i32, howmany: i32, _in: ^fftwf_complex, inembed: ^i32, istride: i32, idist: i32, out: ^f32, onembed: ^i32, ostride: i32, odist: i32, flags: Flags) -> fftwf_plan ---
+	fftwf_plan_many_dft_c2r :: proc(rank: i32, n: [^]i32, howmany: i32, _in: [^]fftwf_complex, inembed: [^]i32, istride: i32, idist: i32, out: [^]f32, onembed: [^]i32, ostride: i32, odist: i32, flags: Flags) -> fftwf_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftwf_plan_dft_c2r :: proc(rank: i32, n: ^i32, _in: ^fftwf_complex, out: ^f32, flags: Flags) -> fftwf_plan ---
+	fftwf_plan_dft_c2r :: proc(rank: i32, n: [^]i32, _in: [^]fftwf_complex, out: [^]f32, flags: Flags) -> fftwf_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftwf_plan_dft_c2r_1d :: proc(n: i32, _in: ^fftwf_complex, out: ^f32, flags: Flags) -> fftwf_plan ---
+	fftwf_plan_dft_c2r_1d :: proc(n: i32, _in: [^]fftwf_complex, out: [^]f32, flags: Flags) -> fftwf_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftwf_plan_dft_c2r_2d :: proc(n0: i32, n1: i32, _in: ^fftwf_complex, out: ^f32, flags: Flags) -> fftwf_plan ---
+	fftwf_plan_dft_c2r_2d :: proc(n0: i32, n1: i32, _in: [^]fftwf_complex, out: [^]f32, flags: Flags) -> fftwf_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftwf_plan_dft_c2r_3d :: proc(n0: i32, n1: i32, n2: i32, _in: ^fftwf_complex, out: ^f32, flags: Flags) -> fftwf_plan ---
+	fftwf_plan_dft_c2r_3d :: proc(n0: i32, n1: i32, n2: i32, _in: [^]fftwf_complex, out: [^]f32, flags: Flags) -> fftwf_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftwf_plan_guru_dft_r2c :: proc(rank: i32, dims: ^fftwf_iodim, howmany_rank: i32, howmany_dims: ^fftwf_iodim, _in: ^f32, out: ^fftwf_complex, flags: Flags) -> fftwf_plan ---
+	fftwf_plan_guru_dft_r2c :: proc(rank: i32, dims: [^]fftwf_iodim, howmany_rank: i32, howmany_dims: [^]fftwf_iodim, _in: [^]f32, out: [^]fftwf_complex, flags: Flags) -> fftwf_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftwf_plan_guru_dft_c2r :: proc(rank: i32, dims: ^fftwf_iodim, howmany_rank: i32, howmany_dims: ^fftwf_iodim, _in: ^fftwf_complex, out: ^f32, flags: Flags) -> fftwf_plan ---
+	fftwf_plan_guru_dft_c2r :: proc(rank: i32, dims: [^]fftwf_iodim, howmany_rank: i32, howmany_dims: [^]fftwf_iodim, _in: [^]fftwf_complex, out: [^]f32, flags: Flags) -> fftwf_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftwf_plan_guru_split_dft_r2c :: proc(rank: i32, dims: ^fftwf_iodim, howmany_rank: i32, howmany_dims: ^fftwf_iodim, _in: ^f32, ro: ^f32, io: ^f32, flags: Flags) -> fftwf_plan ---
+	fftwf_plan_guru_split_dft_r2c :: proc(rank: i32, dims: [^]fftwf_iodim, howmany_rank: i32, howmany_dims: [^]fftwf_iodim, _in: [^]f32, ro: [^]f32, io: [^]f32, flags: Flags) -> fftwf_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftwf_plan_guru_split_dft_c2r :: proc(rank: i32, dims: ^fftwf_iodim, howmany_rank: i32, howmany_dims: ^fftwf_iodim, ri: ^f32, ii: ^f32, out: ^f32, flags: Flags) -> fftwf_plan ---
+	fftwf_plan_guru_split_dft_c2r :: proc(rank: i32, dims: [^]fftwf_iodim, howmany_rank: i32, howmany_dims: [^]fftwf_iodim, ri: [^]f32, ii: [^]f32, out: [^]f32, flags: Flags) -> fftwf_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftwf_plan_guru64_dft_r2c :: proc(rank: i32, dims: ^fftwf_iodim64, howmany_rank: i32, howmany_dims: ^fftwf_iodim64, _in: ^f32, out: ^fftwf_complex, flags: Flags) -> fftwf_plan ---
+	fftwf_plan_guru64_dft_r2c :: proc(rank: i32, dims: [^]fftwf_iodim64, howmany_rank: i32, howmany_dims: [^]fftwf_iodim64, _in: [^]f32, out: [^]fftwf_complex, flags: Flags) -> fftwf_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftwf_plan_guru64_dft_c2r :: proc(rank: i32, dims: ^fftwf_iodim64, howmany_rank: i32, howmany_dims: ^fftwf_iodim64, _in: ^fftwf_complex, out: ^f32, flags: Flags) -> fftwf_plan ---
+	fftwf_plan_guru64_dft_c2r :: proc(rank: i32, dims: [^]fftwf_iodim64, howmany_rank: i32, howmany_dims: [^]fftwf_iodim64, _in: [^]fftwf_complex, out: [^]f32, flags: Flags) -> fftwf_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftwf_plan_guru64_split_dft_r2c :: proc(rank: i32, dims: ^fftwf_iodim64, howmany_rank: i32, howmany_dims: ^fftwf_iodim64, _in: ^f32, ro: ^f32, io: ^f32, flags: Flags) -> fftwf_plan ---
+	fftwf_plan_guru64_split_dft_r2c :: proc(rank: i32, dims: [^]fftwf_iodim64, howmany_rank: i32, howmany_dims: [^]fftwf_iodim64, _in: [^]f32, ro: [^]f32, io: [^]f32, flags: Flags) -> fftwf_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftwf_plan_guru64_split_dft_c2r :: proc(rank: i32, dims: ^fftwf_iodim64, howmany_rank: i32, howmany_dims: ^fftwf_iodim64, ri: ^f32, ii: ^f32, out: ^f32, flags: Flags) -> fftwf_plan ---
+	fftwf_plan_guru64_split_dft_c2r :: proc(rank: i32, dims: [^]fftwf_iodim64, howmany_rank: i32, howmany_dims: [^]fftwf_iodim64, ri: [^]f32, ii: [^]f32, out: [^]f32, flags: Flags) -> fftwf_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftwf_execute_dft_r2c :: proc(p: fftwf_plan, _in: ^f32, out: ^fftwf_complex) ---
+	fftwf_execute_dft_r2c :: proc(p: fftwf_plan, _in: [^]f32, out: [^]fftwf_complex) ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftwf_execute_dft_c2r :: proc(p: fftwf_plan, _in: ^fftwf_complex, out: ^f32) ---
+	fftwf_execute_dft_c2r :: proc(p: fftwf_plan, _in: [^]fftwf_complex, out: [^]f32) ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftwf_execute_split_dft_r2c :: proc(p: fftwf_plan, _in: ^f32, ro: ^f32, io: ^f32) ---
+	fftwf_execute_split_dft_r2c :: proc(p: fftwf_plan, _in: [^]f32, ro: [^]f32, io: [^]f32) ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftwf_execute_split_dft_c2r :: proc(p: fftwf_plan, ri: ^f32, ii: ^f32, out: ^f32) ---
+	fftwf_execute_split_dft_c2r :: proc(p: fftwf_plan, ri: [^]f32, ii: [^]f32, out: [^]f32) ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftwf_plan_many_r2r :: proc(rank: i32, n: ^i32, howmany: i32, _in: ^f32, inembed: ^i32, istride: i32, idist: i32, out: ^f32, onembed: ^i32, ostride: i32, odist: i32, kind: ^fftwf_r2r_kind, flags: Flags) -> fftwf_plan ---
+	fftwf_plan_many_r2r :: proc(rank: i32, n: [^]i32, howmany: i32, _in: [^]f32, inembed: [^]i32, istride: i32, idist: i32, out: [^]f32, onembed: [^]i32, ostride: i32, odist: i32, kind: [^]fftwf_r2r_kind, flags: Flags) -> fftwf_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftwf_plan_r2r :: proc(rank: i32, n: ^i32, _in: ^f32, out: ^f32, kind: ^fftwf_r2r_kind, flags: Flags) -> fftwf_plan ---
+	fftwf_plan_r2r :: proc(rank: i32, n: [^]i32, _in: [^]f32, out: [^]f32, kind: [^]fftwf_r2r_kind, flags: Flags) -> fftwf_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftwf_plan_r2r_1d :: proc(n: i32, _in: ^f32, out: ^f32, kind: fftwf_r2r_kind, flags: Flags) -> fftwf_plan ---
+	fftwf_plan_r2r_1d :: proc(n: i32, _in: [^]f32, out: [^]f32, kind: fftwf_r2r_kind, flags: Flags) -> fftwf_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftwf_plan_r2r_2d :: proc(n0: i32, n1: i32, _in: ^f32, out: ^f32, kind0: fftwf_r2r_kind, kind1: fftwf_r2r_kind, flags: Flags) -> fftwf_plan ---
+	fftwf_plan_r2r_2d :: proc(n0: i32, n1: i32, _in: [^]f32, out: [^]f32, kind0: fftwf_r2r_kind, kind1: fftwf_r2r_kind, flags: Flags) -> fftwf_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftwf_plan_r2r_3d :: proc(n0: i32, n1: i32, n2: i32, _in: ^f32, out: ^f32, kind0: fftwf_r2r_kind, kind1: fftwf_r2r_kind, kind2: fftwf_r2r_kind, flags: Flags) -> fftwf_plan ---
+	fftwf_plan_r2r_3d :: proc(n0: i32, n1: i32, n2: i32, _in: [^]f32, out: [^]f32, kind0: fftwf_r2r_kind, kind1: fftwf_r2r_kind, kind2: fftwf_r2r_kind, flags: Flags) -> fftwf_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftwf_plan_guru_r2r :: proc(rank: i32, dims: ^fftwf_iodim, howmany_rank: i32, howmany_dims: ^fftwf_iodim, _in: ^f32, out: ^f32, kind: ^fftwf_r2r_kind, flags: Flags) -> fftwf_plan ---
+	fftwf_plan_guru_r2r :: proc(rank: i32, dims: [^]fftwf_iodim, howmany_rank: i32, howmany_dims: [^]fftwf_iodim, _in: [^]f32, out: [^]f32, kind: [^]fftwf_r2r_kind, flags: Flags) -> fftwf_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftwf_plan_guru64_r2r :: proc(rank: i32, dims: ^fftwf_iodim64, howmany_rank: i32, howmany_dims: ^fftwf_iodim64, _in: ^f32, out: ^f32, kind: ^fftwf_r2r_kind, flags: Flags) -> fftwf_plan ---
+	fftwf_plan_guru64_r2r :: proc(rank: i32, dims: [^]fftwf_iodim64, howmany_rank: i32, howmany_dims: [^]fftwf_iodim64, _in: [^]f32, out: [^]f32, kind: [^]fftwf_r2r_kind, flags: Flags) -> fftwf_plan ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftwf_execute_r2r :: proc(p: fftwf_plan, _in: ^f32, out: ^f32) ---
+	fftwf_execute_r2r :: proc(p: fftwf_plan, _in: [^]f32, out: [^]f32) ---
 
 	/* end of FFTW_DEFINE_API macro */
 	fftwf_destroy_plan :: proc(p: fftwf_plan) ---
@@ -546,10 +546,10 @@ foreign libf {
 	fftwf_malloc :: proc(n: c.size_t) -> rawptr ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftwf_alloc_real :: proc(n: c.size_t) -> ^f32 ---
+	fftwf_alloc_real :: proc(n: c.size_t) -> [^]f32 ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftwf_alloc_complex :: proc(n: c.size_t) -> ^fftwf_complex ---
+	fftwf_alloc_complex :: proc(n: c.size_t) -> [^]fftwf_complex ---
 
 	/* end of FFTW_DEFINE_API macro */
 	fftwf_free :: proc(p: rawptr) ---
@@ -564,7 +564,7 @@ foreign libf {
 	fftwf_cost :: proc(p: fftwf_plan) -> f64 ---
 
 	/* end of FFTW_DEFINE_API macro */
-	fftwf_alignment_of :: proc(p: ^f32) -> i32 ---
+	fftwf_alignment_of :: proc(p: [^]f32) -> i32 ---
 }
 
 Sign :: enum i32 {
