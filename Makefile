@@ -1,10 +1,10 @@
 fftw3.a: fftw3/fftw3.odin fftw3/utils.odin
 	odin build fftw3 -build-mode:lib -out:fftw3/fftw3.a
 
-test: tests/tests.odin fftw3
+test: tests/tests.odin fftw3.a
 	odin test tests -define:ODIN_TEST_THREADS=1
 
-test-debug: tests/tests.odin fftw3
+test-debug: tests/tests.odin fftw3.a
 	odin test tests -define:ODIN_TEST_THREADS=1 -define:ODIN_TEST_LOG_LEVEL="debug"
 
 download-odin:
